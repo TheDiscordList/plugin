@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thediscordlist/thediscordlist",
+  "title": "TheDiscordList",
+  "description": "Find Discord servers to join, bots to add, and emojis and stickers for your own server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thediscordlist.com",
+  "repository": { "url": "https://github.com/TheDiscordList/plugin", "source": "github" },
+  "icons": [{ "src": "https://thediscordlist.com/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://thediscordlist.com/mcp" }]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "thediscordlist",
+  "version": "1.0.0",
+  "description": "Find Discord servers to join, bots to add, and emojis and stickers for your own server, from the TheDiscordList directory.",
+  "mcpServers": {
+    "thediscordlist": {
+      "type": "http",
+      "url": "https://thediscordlist.com/mcp"
+    }
+  }
+}
