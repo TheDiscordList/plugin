@@ -16,6 +16,9 @@ Ask things like:
 | `.mcp.json` | The remote MCP server at `https://thediscordlist.com/mcp` |
 | `skills/find-on-thediscordlist` | How to turn a request into the right searches |
 | `.claude-plugin/` | The plugin manifest, plus a marketplace manifest so this repo can be added directly |
+| `.cursor-plugin/` | The Cursor plugin manifest |
+| `gemini-extension.json` | The Gemini CLI extension manifest |
+| `server.json` | The entry for the official MCP Registry |
 
 ## Tools
 
@@ -38,6 +41,18 @@ Every tool is read-only except `add-to-server`, which changes your own Discord s
 ```
 /plugin marketplace add TheDiscordList/plugin
 /plugin install thediscordlist@thediscordlist
+```
+
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/TheDiscordList/plugin
+```
+
+**Cursor**: add this to `~/.cursor/mcp.json`, then restart Cursor:
+
+```json
+{ "mcpServers": { "thediscordlist": { "url": "https://thediscordlist.com/mcp" } } }
 ```
 
 **Claude, ChatGPT and other MCP clients**: add `https://thediscordlist.com/mcp` as a custom connector.
