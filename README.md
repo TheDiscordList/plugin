@@ -30,8 +30,9 @@ Ask things like:
 | `browse-categories` | The categories to filter servers and bots by, and the tags to filter emojis and stickers by |
 | `my-listings` | Your own servers and bots, and which servers can take an emoji or sticker |
 | `add-to-server` | Upload an emoji or sticker into one of your servers |
+| `create-post` | Write a news post, as a draft or published, on the page of a server or bot you run |
 
-Every tool is read-only except `add-to-server`, which changes your own Discord server and only when you ask it to.
+Every tool is read-only except `add-to-server`, which changes your own Discord server, and `create-post`, which writes on your own listing's page. Both act only when you ask them to.
 
 ## Install
 
@@ -56,7 +57,7 @@ gemini extensions install https://github.com/TheDiscordList/plugin
 
 **Claude, ChatGPT and other MCP clients**: add `https://thediscordlist.com/mcp` as a custom connector.
 
-Searching needs no account. `my-listings` and `add-to-server` work on your own servers, so the first time you use one you're asked to sign in with Discord and approve the connection. To disconnect, remove the connector from your assistant.
+Searching needs no account. `my-listings`, `add-to-server` and `create-post` work on your own servers and bots, so the first time you use one you're asked to sign in with Discord and approve the connection. To disconnect, remove the connector from your assistant.
 
 ## Privacy and support
 

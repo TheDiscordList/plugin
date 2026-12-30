@@ -1,6 +1,6 @@
 ---
 name: find-on-thediscordlist
-description: Find Discord servers to join, bots to add, and emojis or stickers for a server, using the TheDiscordList tools. Use when someone asks for a Discord community ("a chill server to practise Japanese", "gaming servers"), a bot ("a moderation bot", "a music bot"), or emojis and stickers ("cat emojis", "goofy emojis"), or wants an emoji added to their own server.
+description: Find Discord servers to join, bots to add, and emojis or stickers for a server, using the TheDiscordList tools. Use when someone asks for a Discord community ("a chill server to practise Japanese", "gaming servers"), a bot ("a moderation bot", "a music bot"), or emojis and stickers ("cat emojis", "goofy emojis"), or wants an emoji added to their own server or a news post on their own listing.
 ---
 
 # Finding things on TheDiscordList
@@ -48,6 +48,14 @@ memory: listings change every day.
    since it uses one of the server's emoji or sticker slots.
 3. If no server can take it, say why (the bot is missing or the server is not listed) and
    offer the `download_url` instead.
+
+## Posting news on the person's listing
+
+1. Call `my-listings`. Only listings marked `can_post` can carry a post.
+2. Write the title, the body, one emoji and a tag, and show the person all of it. Call
+   `create-post` with `status: published` only after a clear yes, since it is public at
+   once and goes to the listing's webhooks; otherwise save it with `status: draft`.
+3. Call it once per post: a second call makes a second post.
 
 ## Ground rules
 
